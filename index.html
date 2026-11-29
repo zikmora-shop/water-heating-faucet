@@ -1,0 +1,573 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl" class="scroll-smooth">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=5.0" />
+  <title>ZikMora — الصنبور الكهربائي للتسخين الفوري للماء (3000W)</title>
+
+  <!-- الخطوط العربية + خط Cinzel Decorative للوغو ZikMora -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;700;800;900&family=Cinzel+Decorative:wght@700;900&family=Tajawal:wght@400;500;700;800&display=swap" rel="stylesheet" />
+
+  <!-- Tailwind CSS -->
+  <script src="https://cdn.tailwindcss.com"></script>
+
+  <!-- Meta Pixel Code -->
+  <script>
+    !function(f,b,e,v,n,t,s)
+    {if(f.fbq)return;n=f.fbq=function(){n.callMethod?
+    n.callMethod.apply(n,arguments):n.queue.push(arguments)};
+    if(!f._fbq)f._fbq=n;n.push=n;n.loaded=!0;n.version='2.0';
+    n.queue=[];t=b.createElement(e);t.async=!0;
+    t.src=v;s=b.getElementsByTagName(e)[0];
+    s.parentNode.insertBefore(t,s)}(window, document,'script',
+    'https://connect.facebook.net/en_US/fbevents.js');
+    fbq('init', '1391239479524311');
+    fbq('track', 'PageView');
+  </script>
+  <noscript>
+    <img height="1" width="1" style="display:none"
+      src="https://www.facebook.com/tr?id=1391239479524311&ev=PageView&noscript=1" />
+  </noscript>
+  <!-- End Meta Pixel Code -->
+
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          fontFamily: {
+            sans: ['Cairo', 'Tajawal', 'sans-serif'],
+            logo: ['"Cinzel Decorative"', 'serif'],
+          }
+        }
+      }
+    };
+  </script>
+
+  <style>
+    body {
+      font-family: 'Cairo', 'Tajawal', sans-serif;
+      -webkit-tap-highlight-color: transparent;
+    }
+    .zikmora-logo {
+      font-family: 'Cinzel Decorative', serif;
+      letter-spacing: 0.04em;
+    }
+  </style>
+</head>
+<body class="bg-[#ECE8E1] text-slate-800 antialiased selection:bg-orange-200 selection:text-[#0F2942]">
+
+  <!-- إطار التطبيق المخصص للهاتف (480px) -->
+  <div class="relative mx-auto min-h-screen w-full max-w-[480px] bg-[#FAF8F5] shadow-2xl">
+
+    <!-- شريط علوي أنيق -->
+    <div class="bg-[#0F2942] px-3 py-2 text-center text-[11px] font-bold text-amber-300">
+      🚚 توصيل مجاني لجميع المدن المغربية • الدفع عند الاستلام
+    </div>
+
+    <!-- الهيدر مع لوغو ZikMora بخط Cinzel Decorative -->
+    <header class="sticky top-0 z-30 flex items-center justify-between border-b border-stone-200/90 bg-white/95 px-4 py-3 backdrop-blur">
+      <a href="#" class="zikmora-logo text-xl font-black text-[#0F2942] transition hover:text-orange-600">
+        ZikMora
+      </a>
+
+      <a
+        href="#order-form"
+        class="shrink-0 rounded-full bg-orange-600 px-4 py-2 text-xs font-extrabold text-white shadow-sm shadow-orange-600/25 transition hover:bg-orange-700 active:scale-95"
+      >
+        اطلب بـ 299 درهم
+      </a>
+    </header>
+
+    <!-- قسم البداية (Hero Section) بتصميم مشرق ومنظم -->
+    <section class="bg-gradient-to-b from-white via-[#FAF8F5] to-[#F3EFE8] px-4 pt-5 pb-6">
+      <div class="flex items-center justify-between gap-2">
+        <span class="inline-flex items-center rounded-full bg-orange-100 px-3 py-1 text-[11px] font-extrabold text-orange-700">
+          🔥 تسخين فوري خلال ثوانٍ
+        </span>
+        <span class="rounded-full bg-[#0F2942]/10 px-2.5 py-1 text-[11px] font-extrabold text-[#0F2942]">
+          3000W • 220V
+        </span>
+      </div>
+
+      <h1 class="mt-3 text-2xl font-black leading-[1.35] text-[#0F2942]">
+        ماء ساخن فوري في مطبخك وحمامك <span class="text-orange-600">بلا خزان!</span>
+      </h1>
+
+      <p class="mt-2 text-xs leading-relaxed text-slate-600">
+        صنبور كهربائي ذكي بشاشة رقمية <strong class="text-[#0F2942]"></strong>، مثالي لغسل الأواني في المطبخ والاستحمام والاستعمال اليومي بدون انتظار.
+      </p>
+
+      <!-- عرض المنتج والصورة -->
+      <div class="relative mt-4 overflow-hidden rounded-3xl border border-stone-200/90 bg-white p-4 shadow-sm">
+        <div class="absolute top-3 left-3 flex items-center gap-1.5 rounded-xl bg-[#0F2942] px-2.5 py-1 text-white shadow-xs">
+          <span class="h-2 w-2 rounded-full bg-orange-400"></span>
+          <span class="font-mono text-xs font-black text-amber-300">30°–60°</span>
+        </div>
+
+        <img
+          src="faucet.jpg"
+          alt="الصنبور الكهربائي للتسخين الفوري للماء 3000W"
+          class="mx-auto max-h-72 w-auto object-contain"
+          onerror="this.style.display='none'; this.nextElementSibling.classList.remove('hidden');"
+        />
+        <div class="hidden rounded-xl border border-stone-200 bg-stone-50 p-6 text-center text-slate-700">
+          <p class="text-sm font-extrabold">الصنبور الكهربائي للتسخين الفوري (3000W)</p>
+          <p class="mt-1 text-xs text-orange-600">ضع صورة المنتج باسم faucet.jpg بجانب ملف الصفحة لتظهر هنا</p>
+        </div>
+
+        <!-- شريط الثمن والعرض داخل البطاقة -->
+        <div class="mt-3 flex items-center justify-between rounded-2xl bg-[#FAF8F5] px-3.5 py-2.5 border border-stone-200/70">
+          <div class="flex items-baseline gap-2">
+            <span class="text-2xl font-black text-orange-600">299 درهم</span>
+            <span class="text-xs font-semibold text-slate-400 line-through">349 درهم</span>
+          </div>
+          <span class="rounded-lg bg-emerald-100 px-2.5 py-1 text-[11px] font-extrabold text-emerald-800">
+            تخفيض 15%
+          </span>
+        </div>
+      </div>
+    </section>
+
+    <!-- استمارة الطلب (Checkout Express) مباشرة تحت صورة المنتج -->
+    <section id="order-form" class="border-y-2 border-orange-500/30 bg-[#FAF8F5] px-4 pt-2 pb-6">
+      <div class="text-center">
+        <h2 class="mt-0 text-xl font-black text-[#0F2942]">للطلب، المرجو إدخال المعلومات أسفله</h2>
+        <p class="mt-3 text-xs text-slate-500">يرجى التأكد من صحة المعلومات قبل الطلب</p>
+      </div>
+
+      <form id="codForm" class="mt-5 space-y-4" novalidate>
+        <!-- اختيار العرض -->
+        <div class="space-y-2.5">
+          <label class="block text-xs font-extrabold text-[#0F2942]">اختر العرض المناسب:</label>
+
+          <!-- العرض الافتراضي: 299 درهم -->
+          <label class="pack-option flex cursor-pointer items-center justify-between rounded-2xl border-2 border-orange-600 bg-white p-3.5 transition">
+            <div class="flex items-center gap-3">
+              <input
+                type="radio"
+                name="pack"
+                value="عرض قطعة واحدة"
+                data-price="299 درهم"
+                checked
+                class="h-4 w-4 accent-orange-600"
+              />
+              <div>
+                <p class="text-xs font-extrabold text-[#0F2942]">صنبور كهربائي واحد (x1)</p>
+                <span class="mt-0.5 inline-block rounded-md bg-orange-100 px-2 py-0.5 text-[10px] font-bold text-orange-700">
+                   تخفيض 15% + توصيل مجاني
+                </span>
+              </div>
+            </div>
+            <div class="text-left">
+              <span class="block text-[11px] text-slate-400 line-through">349 درهم</span>
+              <span class="text-base font-black text-orange-600">299 درهم</span>
+            </div>
+          </label>
+
+          <!-- عرض قطعتين -->
+          <label class="pack-option flex cursor-pointer items-center justify-between rounded-2xl border border-stone-200 bg-white p-3.5 transition">
+            <div class="flex items-center gap-3">
+              <input
+                type="radio"
+                name="pack"
+                value="عرض قطعتين"
+                data-price="549 درهم"
+                class="h-4 w-4 accent-orange-600"
+              />
+              <div>
+                <p class="text-xs font-extrabold text-[#0F2942]">عرض قطعتين (المطبخ والحمام)</p>
+                <span class="mt-0.5 inline-block rounded-md bg-amber-100 px-2 py-0.5 text-[10px] font-bold text-amber-800">
+                  تخفيض 25% + توصيل مجاني
+                </span>
+              </div>
+            </div>
+            <div class="text-left">
+              <span class="block text-[11px] text-slate-400 line-through">698 درهم</span>
+              <span class="text-base font-black text-orange-600">549 درهم</span>
+            </div>
+          </label>
+        </div>
+
+        <!-- معلومات الزبون -->
+        <div class="space-y-3 pt-1">
+          <div>
+            <label for="customerName" class="sr-only">الاسم</label>
+            <input
+              id="customerName"
+              name="Name"
+              type="text"
+              required
+              placeholder="الاسم"
+              class="min-h-[52px] w-full rounded-xl border border-stone-300 bg-white px-4 text-sm text-slate-900 placeholder-slate-400 focus:border-orange-600 focus:outline-none focus:ring-2 focus:ring-orange-500/20"
+            />
+          </div>
+
+          <div>
+            <label for="customerPhone" class="sr-only">رقم الهاتف</label>
+            <input
+              id="customerPhone"
+              name="Phone"
+              type="tel"
+              inputmode="tel"
+              dir="rtl"
+              required
+              placeholder="رقم الهاتف"
+              class="min-h-[52px] w-full rounded-xl border border-stone-300 bg-white px-4 text-sm text-slate-900 placeholder-slate-400 focus:border-orange-600 focus:outline-none focus:ring-2 focus:ring-orange-500/20"
+            />
+          </div>
+
+          <div>
+            <label for="customerCity" class="sr-only">المدينة</label>
+            <input
+              id="customerCity"
+              name="City"
+              type="text"
+              required
+              placeholder="المدينة"
+              class="min-h-[52px] w-full rounded-xl border border-stone-300 bg-white px-4 text-sm text-slate-900 placeholder-slate-400 focus:border-orange-600 focus:outline-none focus:ring-2 focus:ring-orange-500/20"
+            />
+          </div>
+        </div>
+
+        <!-- رسالة خطأ التحقق -->
+        <p id="formError" class="hidden rounded-xl border border-red-200 bg-red-50 px-3 py-2.5 text-center text-xs font-bold text-red-600"></p>
+
+        <!-- ملخص الطلب -->
+        <div class="rounded-2xl border border-stone-200 bg-white p-3.5 text-xs">
+          <div class="flex items-center justify-between text-slate-600">
+            <span>العرض المختار:</span>
+            <span id="summaryPack" class="font-extrabold text-[#0F2942]"> عرض قطعة واحدة </span>
+          </div>
+          <div class="mt-1.5 flex items-center justify-between text-slate-600">
+            <span>التوصيل:</span>
+            <span class="font-bold text-emerald-700">مجاني (0 درهم)</span>
+          </div>
+          <div class="mt-2 flex items-center justify-between border-t border-stone-200 pt-2 text-sm font-black text-orange-600">
+            <span>مجموع الدفع :</span>
+            <span id="summaryPrice">299 درهم</span>
+          </div>
+        </div>
+
+        <!-- زر تأكيد الطلب -->
+        <button
+          id="submitBtn"
+          type="submit"
+          class="flex min-h-[54px] w-full cursor-pointer items-center justify-center rounded-2xl bg-orange-600 px-5 py-3.5 text-base font-black text-white shadow-md shadow-orange-600/25 transition hover:bg-orange-700 active:scale-[0.99] disabled:opacity-60"
+        >
+          اطلب الآن
+        </button>
+      </form>
+    </section>
+
+    <!-- شريط المواصفات الأساسية -->
+    <section class="border-b border-stone-200/80 bg-white px-4 py-4">
+      <div class="grid grid-cols-3 gap-2.5 text-center">
+        <div class="rounded-2xl bg-[#FAF8F5] p-3 border border-stone-200/70">
+          <p class="text-sm font-black text-orange-600">3000 واط</p>
+          <p class="mt-0.5 text-[11px] font-bold text-slate-600">تسخين في ثوانٍ</p>
+        </div>
+        <div class="rounded-2xl bg-[#FAF8F5] p-3 border border-stone-200/70">
+          <p class="text-sm font-black text-[#0F2942]">شاشة رقمية</p>
+          <p class="mt-0.5 text-[11px] font-bold text-slate-600">حرارة 30° إلى 60°</p>
+        </div>
+        <div class="rounded-2xl bg-[#FAF8F5] p-3 border border-stone-200/70">
+          <p class="text-sm font-black text-emerald-700">بدون خزان</p>
+          <p class="mt-0.5 text-[11px] font-bold text-slate-600">توفير المساحة • 220V</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- المميزات والاستخدامات -->
+    <section class="space-y-4 px-4 py-6">
+      <div>
+        <span class="text-xs font-extrabold text-orange-600">اختيار عملي لكل بيت</span>
+        <h2 class="mt-0.5 text-lg font-black text-[#0F2942]">علاش غادي يعجبك فـ الاستعمال اليومي؟</h2>
+      </div>
+
+      <div class="space-y-2.5">
+        <div class="flex items-start gap-3 rounded-2xl border border-stone-200/80 bg-white p-3.5 shadow-2xs">
+          <span class="flex h-9 w-9 shrink-0 items-center justify-center rounded-xl bg-orange-100 text-base">🔥</span>
+          <div>
+            <h3 class="text-xs font-black text-[#0F2942]">تسخين فوري للماء خلال ثوانٍ</h3>
+            <p class="mt-0.5 text-[11px] leading-relaxed text-slate-600">
+              قدرة 3000 واط كتعطيك ماءً ساخناً مباشرة عند فتح الصنبور بلا انتظار طويل ولا خزان ضخم.
+            </p>
+          </div>
+        </div>
+
+        <div class="flex items-start gap-3 rounded-2xl border border-stone-200/80 bg-white p-3.5 shadow-2xs">
+          <span class="flex h-9 w-9 shrink-0 items-center justify-center rounded-xl bg-amber-100 text-base">🌡️</span>
+          <div>
+            <h3 class="text-xs font-black text-[#0F2942]">تحكم واضح في الحرارة من 30° إلى 60°</h3>
+            <p class="mt-0.5 text-[11px] leading-relaxed text-slate-600">
+              شاشة رقمية واضحة كتعرض درجة حرارة الماء باش تضبطها حسب غسل الأواني أو الاستحمام والاستخدام اليومي.
+            </p>
+          </div>
+        </div>
+
+        <div class="flex items-start gap-3 rounded-2xl border border-stone-200/80 bg-white p-3.5 shadow-2xs">
+          <span class="flex h-9 w-9 shrink-0 items-center justify-center rounded-xl bg-sky-100 text-base">🍳</span>
+          <div>
+            <h3 class="text-xs font-black text-[#0F2942]">مثالي للمطبخ، غسل الأواني والحمام</h3>
+            <p class="mt-0.5 text-[11px] leading-relaxed text-slate-600">
+              تصميم مدمج وأنيق كيخدم بجهد 220V وكيناسب مختلف المساحات بلا تعقيد في التركيب.
+            </p>
+          </div>
+        </div>
+      </div>
+
+      <!-- مقارنة سريعة -->
+      <div class="overflow-hidden rounded-2xl border border-stone-200 bg-white">
+        <div class="grid grid-cols-2 divide-x divide-x-reverse divide-stone-200 text-xs">
+          <div class="p-3.5 bg-orange-50/40">
+            <p class="font-black text-orange-700">الصنبور الكهربائي</p>
+            <ul class="mt-2 space-y-1.5 text-[11px] font-semibold text-slate-700">
+              <li>✓ ماء ساخن في ثوانٍ</li>
+              <li>✓ شاشة رقمية (30°–60°)</li>
+              <li>✓ بدون خزان وموفر للمساحة</li>
+              <li>✓ مناسب للمطبخ والحمام</li>
+            </ul>
+          </div>
+          <div class="p-3.5">
+            <p class="font-black text-slate-400">الطريقة العادية</p>
+            <ul class="mt-2 space-y-1.5 text-[11px] text-slate-500">
+              <li>✕ انتظار تسخين الماء</li>
+              <li>✕ بلا عرض رقمي للحرارة</li>
+              <li>✕ يشغل مساحة أو يحتاج تمديدات</li>
+              <li>✕ إزعاج فـ أوقات البرد</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- آراء الزبناء -->
+    <section class="border-t border-stone-200/80 bg-white px-4 py-6">
+      <h2 class="text-base font-black text-[#0F2942]">آراء زبنائنا ⭐⭐⭐⭐⭐</h2>
+      <div class="mt-3 space-y-2.5 text-xs">
+        <div class="rounded-2xl border border-stone-200/80 bg-[#FAF8F5] p-3.5">
+          <div class="flex items-center justify-between">
+            <span class="font-extrabold text-[#0F2942]">ياسين الفاسي — مراكش</span>
+            <span class="text-[11px] font-bold text-amber-500">★★★★★</span>
+          </div>
+          <p class="mt-1.5 text-[11px] leading-relaxed text-slate-600">
+            "عملي بزاف فـ الكوزينة، كيسخن دغيا والشاشة واضحة، وخلصت حتى وصلني الطرد."
+          </p>
+        </div>
+
+        <div class="rounded-2xl border border-stone-200/80 bg-[#FAF8F5] p-3.5">
+          <div class="flex items-center justify-between">
+            <span class="font-extrabold text-[#0F2942]">سلمى المنصوري — طنجة</span>
+            <span class="text-[11px] font-bold text-amber-500">★★★★★</span>
+          </div>
+          <p class="mt-1.5 text-[11px] leading-relaxed text-slate-600">
+            "مرتب وما كياخدش ليسباس، مفيد بزاف فـ غسل الماعن والاستعمال اليومي في البرد."
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <!-- الأسئلة الشائعة -->
+    <section class="border-t border-stone-200/80 bg-white px-4 py-6">
+      <h2 class="mb-3 text-base font-black text-[#0F2942]">أسئلة شائعة</h2>
+      <div class="space-y-2.5 text-xs">
+        <details class="rounded-xl border border-stone-200 bg-[#FAF8F5] p-3.5">
+          <summary class="cursor-pointer font-extrabold text-[#0F2942]">واش كيحتاج خزان ولا شوفو؟</summary>
+          <p class="mt-2 leading-relaxed text-slate-600">
+            لا، الصنبور كيسخن الماء مباشرة عند مروروه بقدرة 3000 واط ويعمل بجهد 220V بلا خزان.
+          </p>
+        </details>
+        <details class="rounded-xl border border-stone-200 bg-[#FAF8F5] p-3.5">
+          <summary class="cursor-pointer font-extrabold text-[#0F2942]">كيفاش كيتبدل الثمن من 349 لـ 299 درهم؟</summary>
+          <p class="mt-2 leading-relaxed text-slate-600">
+            العرض الحالي مضبوط مباشرة على 299 درهم مع توصيل مجاني والدفع عند الاستلام.
+          </p>
+        </details>
+      </div>
+    </section>
+
+    <!-- الفوتر مع لوغو ZikMora بخط Cinzel Decorative -->
+    <footer class="border-t border-stone-200 bg-[#0F2942] px-5 pt-7 pb-6 text-center text-white">
+      <div class="zikmora-logo text-2xl font-black text-amber-300">
+        ZikMora
+      </div>
+      <p class="mt-1 text-[11px] font-semibold text-slate-300">
+        توصيل مجاني لجميع المدن • الدفع عند الاستلام
+      </p>
+      <p class="mt-4 border-t border-white/10 pt-3 text-[11px] text-slate-400">
+        © 2026 ZikMora — جميع الحقوق محفوظة
+      </p>
+    </footer>
+
+    <!-- نافذة تأكيد الطلب -->
+    <div id="successModal" class="fixed inset-0 z-50 hidden items-center justify-center bg-black/65 p-4 backdrop-blur-xs">
+      <div class="w-full max-w-sm rounded-3xl bg-white p-6 text-center shadow-2xl">
+        <div class="mx-auto flex h-14 w-14 items-center justify-center rounded-full bg-emerald-100 text-2xl font-black text-emerald-600">
+          ✓
+        </div>
+        <h3 class="mt-4 text-lg font-black text-[#0F2942]">تم تسجيل طلبك بنجاح!</h3>
+        <p class="mt-1.5 text-xs leading-relaxed text-slate-600">
+          شكراً لطلبك من <span class="zikmora-logo font-bold text-orange-600">ZikMora</span>. غادي نتصلو بك قريباً لتأكيد الطلب.
+        </p>
+
+        <div id="modalOrderDetails" class="mt-4 space-y-1 rounded-2xl border border-stone-200 bg-[#FAF8F5] p-3.5 text-right text-xs text-slate-700"></div>
+
+        <button
+          id="closeModalBtn"
+          type="button"
+          class="mt-5 min-h-[48px] w-full cursor-pointer rounded-xl bg-orange-600 px-4 py-2.5 text-xs font-extrabold text-white transition hover:bg-orange-700"
+        >
+          حسناً
+        </button>
+      </div>
+    </div>
+
+  </div>
+
+  <script>
+    const GOOGLE_SCRIPT_URL = 'https://script.google.com/macros/s/AKfycbzoqU6mbV-UzE2y62ooiyyZ4hy-o6WlEbMpXbRPjORb0oNt0tljSsJb3piVpnKoX_UfrQ/exec';
+
+    const form = document.getElementById('codForm');
+    const packInputs = Array.from(document.querySelectorAll('input[name="pack"]'));
+    const packLabels = Array.from(document.querySelectorAll('.pack-option'));
+    const summaryPack = document.getElementById('summaryPack');
+    const summaryPrice = document.getElementById('summaryPrice');
+    const formError = document.getElementById('formError');
+    const submitBtn = document.getElementById('submitBtn');
+    const successModal = document.getElementById('successModal');
+    const modalOrderDetails = document.getElementById('modalOrderDetails');
+    const closeModalBtn = document.getElementById('closeModalBtn');
+
+    function updateSelectedPackUI() {
+      const selected = packInputs.find(input => input.checked) || packInputs[0];
+      const packName = selected.value;
+      const priceText = selected.dataset.price;
+
+      packLabels.forEach(label => {
+        const radio = label.querySelector('input[type="radio"]');
+        if (radio.checked) {
+          label.classList.remove('border', 'border-stone-200');
+          label.classList.add('border-2', 'border-orange-600');
+        } else {
+          label.classList.remove('border-2', 'border-orange-600');
+          label.classList.add('border', 'border-stone-200');
+        }
+      });
+
+      summaryPack.textContent = packName;
+      summaryPrice.textContent = priceText;
+      submitBtn.textContent = `تأكيد الطلب الآن — ${priceText}`;
+    }
+
+    packInputs.forEach(input => {
+      input.addEventListener('change', updateSelectedPackUI);
+    });
+
+    function isValidMoroccanPhone(phone) {
+      const cleaned = phone.replace(/[\s\-().+]/g, '');
+      return /^(0[567]\d{8}|212[567]\d{8})$/.test(cleaned);
+    }
+
+    function showError(message) {
+      formError.textContent = message;
+      formError.classList.remove('hidden');
+    }
+
+    function hideError() {
+      formError.textContent = '';
+      formError.classList.add('hidden');
+    }
+
+    function openSuccessModal(name, phone, city, pack, price) {
+      modalOrderDetails.innerHTML = `
+        <p><strong>الاسم:</strong> ${name}</p>
+        <p><strong>الهاتف:</strong> <span dir="ltr">${phone}</span></p>
+        <p><strong>المدينة:</strong> ${city}</p>
+        <p><strong>العرض:</strong> ${pack} — <strong class="text-orange-600">${price}</strong></p>
+      `;
+
+      successModal.classList.remove('hidden');
+      successModal.classList.add('flex');
+
+      form.reset();
+      packInputs[0].checked = true;
+      updateSelectedPackUI();
+    }
+
+    form.addEventListener('submit', async function (e) {
+      e.preventDefault();
+      hideError();
+
+      const name = document.getElementById('customerName').value.trim();
+      const phone = document.getElementById('customerPhone').value.trim();
+      const city = document.getElementById('customerCity').value.trim();
+      const selectedPack = packInputs.find(input => input.checked) || packInputs[0];
+      const pack = selectedPack.value;
+      const price = selectedPack.dataset.price;
+
+      if (name.length < 2) {
+        showError('المرجو ادخال الاسم الكامل بشكل صحيح.');
+        return;
+      }
+
+      if (!isValidMoroccanPhone(phone)) {
+        showError('المرجو ادخال رقم الهاتف بشكل صحيح.');
+        return;
+      }
+
+      if (city.length < 2) {
+        showError('المرجو ادخال اسم المدينة.');
+        return;
+      }
+
+      submitBtn.disabled = true;
+      submitBtn.textContent = 'جاري تسجيل الطلب...';
+
+      const payload = new URLSearchParams({
+        Name: name,
+        Phone: phone,
+        City: city,
+        Pack: pack,
+        Price: price
+      });
+
+      try {
+        await fetch(GOOGLE_SCRIPT_URL, {
+          method: 'POST',
+          mode: 'no-cors',
+          headers: { 'Content-Type': 'application/x-www-form-urlencoded;charset=UTF-8' },
+          body: payload.toString()
+        });
+      } catch (err) {
+        // تجاهل أخطاء الشبكة بعد الإرسال
+      }
+
+      const numericPrice = parseFloat(String(price).replace(/[^\d.]/g, '')) || 299;
+      if (typeof fbq === 'function') {
+        fbq('track', 'Purchase', {
+          value: numericPrice,
+          currency: 'MAD',
+          content_name: pack,
+          content_type: 'product'
+        });
+      }
+
+      openSuccessModal(name, phone, city, pack, price);
+
+      submitBtn.disabled = false;
+      updateSelectedPackUI();
+    });
+
+    closeModalBtn.addEventListener('click', function (e) {
+      e.preventDefault();
+      e.stopPropagation();
+      successModal.classList.add('hidden');
+      successModal.classList.remove('flex');
+    });
+
+    updateSelectedPackUI();
+  </script>
+</body>
+</html>
