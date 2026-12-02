@@ -430,6 +430,14 @@
 
   </div>
 
+  <iframe
+    name="googleSheetFrame"
+    id="googleSheetFrame"
+    title="إرسال الطلب"
+    style="width:0;height:0;border:0;position:absolute;left:-9999px;"
+    aria-hidden="true"
+  ></iframe>
+
   <script>
     const GOOGLE_SCRIPT_URL = 'https://script.google.com/macros/s/AKfycbzoqU6mbV-UzE2y62ooiyyZ4hy-o6WlEbMpXbRPjORb0oNt0tljSsJb3piVpnKoX_UfrQ/exec';
 
@@ -500,16 +508,63 @@
       updateSelectedPackUI();
     }
 
-    form.addEventListener('submit', async function (e) {
+    let pendingRequestId = null;
+    let requestTimeout = null;
+
+    function resetSubmitButton() {
+      submitBtn.disabled = false;
+      submitBtn.textContent = 'اطلب الآن';
+      updateSelectedPackUI();
+    }
+
+    window.addEventListener('message', function (event) {
+      const data = event.data;
+
+      if (
+        !data ||
+        data.type !== 'ZIKMORA_ORDER_RESULT' ||
+        !pendingRequestId ||
+        data.requestId !== pendingRequestId
+      ) {
+        return;
+      }
+
+      clearTimeout(requestTimeout);
+      pendingRequestId = null;
+
+      if (data.result === 'success') {
+        const name = document.getElementById('customerName').value.trim();
+        const phone = document.getElementById('customerPhone').value.trim();
+        const city = document.getElementById('customerCity').value.trim();
+        const selectedPack = packInputs.find(input => input.checked) || packInputs[0];
+        const pack = selectedPack.value;
+        const price = selectedPack.dataset.price;
+        const numericPrice = parseFloat(String(price).replace(/[^\d.]/g, '')) || 299;
+
+        if (typeof fbq === 'function') {
+          fbq('track', 'Purchase', {
+            value: numericPrice,
+            currency: 'MAD',
+            content_name: pack,
+            content_type: 'product'
+          });
+        }
+
+        openSuccessModal(name, phone, city, pack, price);
+        resetSubmitButton();
+      } else {
+        showError('تعذر تسجيل الطلب حالياً. المرجو المحاولة مرة أخرى.');
+        resetSubmitButton();
+      }
+    });
+
+    form.addEventListener('submit', function (e) {
       e.preventDefault();
       hideError();
 
       const name = document.getElementById('customerName').value.trim();
       const phone = document.getElementById('customerPhone').value.trim();
       const city = document.getElementById('customerCity').value.trim();
-      const selectedPack = packInputs.find(input => input.checked) || packInputs[0];
-      const pack = selectedPack.value;
-      const price = selectedPack.dataset.price;
 
       if (name.length < 2) {
         showError('المرجو ادخال الاسم الكامل بشكل صحيح.');
@@ -529,39 +584,51 @@
       submitBtn.disabled = true;
       submitBtn.textContent = 'جاري تسجيل الطلب...';
 
-      const payload = new URLSearchParams({
-        Name: name,
-        Phone: phone,
-        City: city,
-        Pack: pack,
-        Price: price
-      });
+      const requestId = Date.now().toString() + '-' + Math.random().toString(36).slice(2);
+      pendingRequestId = requestId;
 
-      try {
-        await fetch(GOOGLE_SCRIPT_URL, {
-          method: 'POST',
-          mode: 'no-cors',
-          headers: { 'Content-Type': 'application/x-www-form-urlencoded;charset=UTF-8' },
-          body: payload.toString()
-        });
-      } catch (err) {
-        // تجاهل أخطاء الشبكة بعد الإرسال
+      let requestIdInput = form.querySelector('input[name="RequestId"]');
+      if (!requestIdInput) {
+        requestIdInput = document.createElement('input');
+        requestIdInput.type = 'hidden';
+        requestIdInput.name = 'RequestId';
+        form.appendChild(requestIdInput);
       }
+      requestIdInput.value = requestId;
 
-      const numericPrice = parseFloat(String(price).replace(/[^\d.]/g, '')) || 299;
-      if (typeof fbq === 'function') {
-        fbq('track', 'Purchase', {
-          value: numericPrice,
-          currency: 'MAD',
-          content_name: pack,
-          content_type: 'product'
-        });
+      const selectedPack = packInputs.find(input => input.checked) || packInputs[0];
+
+      let packInput = form.querySelector('input[name="Pack"]');
+      if (!packInput) {
+        packInput = document.createElement('input');
+        packInput.type = 'hidden';
+        packInput.name = 'Pack';
+        form.appendChild(packInput);
       }
+      packInput.value = selectedPack.value;
 
-      openSuccessModal(name, phone, city, pack, price);
+      let priceInput = form.querySelector('input[name="Price"]');
+      if (!priceInput) {
+        priceInput = document.createElement('input');
+        priceInput.type = 'hidden';
+        priceInput.name = 'Price';
+        form.appendChild(priceInput);
+      }
+      priceInput.value = selectedPack.dataset.price;
 
-      submitBtn.disabled = false;
-      updateSelectedPackUI();
+      form.method = 'POST';
+      form.action = GOOGLE_SCRIPT_URL;
+      form.target = 'googleSheetFrame';
+
+      requestTimeout = setTimeout(function () {
+        if (pendingRequestId !== requestId) return;
+
+        pendingRequestId = null;
+        showError('تأخر تسجيل الطلب. المرجو التحقق من الاتصال والمحاولة مرة أخرى.');
+        resetSubmitButton();
+      }, 20000);
+
+      form.submit();
     });
 
     closeModalBtn.addEventListener('click', function (e) {
